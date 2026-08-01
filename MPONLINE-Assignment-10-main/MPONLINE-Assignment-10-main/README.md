@@ -1,14 +1,14 @@
 # Heart Disease Prediction REST API & Cloud Deployment
 
-**Author:** Akshat Garg
+**Author:** Deepika
 
-**Registration Number:** 23BCE10641
+**Registration Number:** 23BCY10185
 
-**Application Number:** IN26011052
+**Application Number:** IN26011679
 
 **Batch Number:** 1A
 
-**Email ID:** akshat.23bce10641@vitbhopal.ac.in
+**Email ID:** deepika.23bcy10185@vitbhopal.ac.in
 
 **Render Deployment URL:** [https://mponline-assignment-10-zqlt.onrender.com](https://mponline-assignment-10-zqlt.onrender.com)
 
